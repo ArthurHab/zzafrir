@@ -15,6 +15,7 @@
             ['id' => 'dashboard', 'label' => 'Dashboard', 'icon' => '🏠', 'link' => 'dashboard.php'],
             ['id' => 'clientes', 'label' => 'Clientes', 'icon' => '👥', 'link' => 'clientes.php'],
             ['id' => 'servicos', 'label' => 'Serviços', 'icon' => '✂️', 'link' => 'servicos.php'],
+            ['id' => 'funcionarios', 'label' => 'Funcionários', 'icon' => '👨‍💼', 'link' => 'funcionarios.php'],
             ['id' => 'agendamentos', 'label' => 'Agendamentos', 'icon' => '📅', 'link' => '#'],
         ];
 
