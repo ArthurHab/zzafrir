@@ -16,7 +16,7 @@
             ['id' => 'clientes', 'label' => 'Clientes', 'icon' => '👥', 'link' => 'clientes.php'],
             ['id' => 'servicos', 'label' => 'Serviços', 'icon' => '✂️', 'link' => 'servicos.php'],
             ['id' => 'funcionarios', 'label' => 'Funcionários', 'icon' => '👨‍💼', 'link' => 'funcionarios.php'],
-            ['id' => 'agendamentos', 'label' => 'Agendamentos', 'icon' => '📅', 'link' => '#'],
+            ['id' => 'agendamentos', 'label' => 'Agendamentos', 'icon' => '📅', 'link' => 'agendamentos.php'],
         ];
 
         foreach ($menuItems as $item):
